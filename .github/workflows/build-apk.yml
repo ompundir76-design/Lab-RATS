@@ -79,7 +79,7 @@ jobs:
       - name: Find produced APKs
         id: findapk
         run: |
-          find .. -name '*.apk' -type f 2>/dev/null | tee /tmp/apks.txt
+          find . -name "*.apk" -type f 2>/dev/null | tee /tmp/apks.txt
           if [ ! -s /tmp/apks.txt ]; then
             echo "::error::No APK produced by build"
             exit 1
